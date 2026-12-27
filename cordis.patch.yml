@@ -1,0 +1,14 @@
+- insert:
+    - id: neoforge-mods
+      name: "@local/dsh-neoforge-mods"
+      config:
+        inboxDir: "G:/MinEgdeAI/neoforge-mods/inbox"
+        modsDir: "G:/MinEgdeMCServer/mods"
+        serverHost: "minegdemcserver.cc.cd"
+        serverPort: 25565
+        gameVersion: "1.21.1"
+        loaderVersion: "21.1.268"
+        pollIntervalMs: 2500
+        autoWatchInbox: true
+        resolveDependencies: true
+        maxDownloadMB: 256

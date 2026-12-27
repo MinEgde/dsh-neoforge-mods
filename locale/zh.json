@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "NeoForge 模组管家",
+    "description": "在 DeepSeek Harness 里管理 Minecraft 1.21.1 NeoForge 服务端模组。打开「设置 → 模组管家」可以可视化修改服务器地址、投放目录、服务端 mods 目录和自动处理选项，保存后立即生效。把 NeoForge 1.21.1 的 .jar 直接放进 C:\\Users\\MinEgde\\Desktop\\123\\neoforge-mods\\inbox；后台会自动校验并复制到 G:\\MinEgdeMCServer\\mods，旧版本先备份到投放目录的 .backups。也可以直接说“安装 Modrinth 的 ferrite-core”或贴出模组链接：AI 会用 neoforge_search_mods 和 neoforge_install_mod 查找、下载并解析必需依赖，还能查看服务器状态、列出或移除模组。新模组需手动重启服务端才生效；插件不会自动重启、不会通过远程面板上传，也不安装 Fabric 或旧版 Forge。文件操作仅适用于本机或已挂载目录。"
+  }
+}

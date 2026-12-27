@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "NeoForge mod manager",
+    "description": "Manages Minecraft 1.21.1 NeoForge server mods from DeepSeek Harness. Open Settings → Mod manager to edit the server address, drop folder, server mods folder, and automation options in a form; saving applies immediately. Drop NeoForge 1.21.1 .jar files into C:\\Users\\MinEgde\\Desktop\\123\\neoforge-mods\\inbox; the watcher validates them and copies them to G:\\MinEgdeMCServer\\mods, backing up older versions under the drop folder's .backups. You can also say “install ferrite-core from Modrinth” or paste a mod link: the assistant uses neoforge_search_mods and neoforge_install_mod to find, download and resolve required dependencies, and can check server status, list or remove mods. Restart the server manually to load changes; the plugin never restarts it, upload through a remote panel, or install Fabric or legacy Forge jars. File operations require a local or already-mounted directory."
+  }
+}

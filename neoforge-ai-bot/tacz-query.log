@@ -1,0 +1,90 @@
+EV auth ok profile=MinEgdAl
+pkt minecraft:unregister 691
+pkt minecraft:register 133
+pkt minecraft:register 284
+pkt minecraft:brand 20
+pkt tacz:server_synced_entity_data_mapping 399
+sent TACZ negotiation, ack, and zero-channel reset
+pkt neoforge:network 785
+pkt minecraft:register 494
+pkt neoforge:known_registry_data_maps 385
+sent empty known maps reply
+pkt neoforge:network 5
+pkt minecraft:register 133
+pkt neoforge:extensible_enum_data 562
+sent enum ack
+pkt minecraft:register 26
+pkt minecraft:unregister 133
+pkt minecraft:register 58
+EV login username=MinEgdAl
+pkt sable:udp_activation 16
+pkt simulated:end_sea 136
+pkt tacz:server_sync_gun_pack 27367
+pkt goreandmore_redux:blood_palette 3
+pkt minecraft:register 0
+pkt sable:physics_property 132
+pkt sable:physics_property 67
+pkt sable:physics_property 243
+pkt sable:physics_property 121
+pkt sable:physics_property 67
+pkt sable:physics_property 111
+pkt sable:physics_property 60
+pkt sable:physics_property 106
+pkt sable:physics_property 115
+pkt sable:physics_property 67
+pkt sable:physics_property 69
+pkt sable:physics_property 98
+pkt sable:physics_property 107
+pkt sable:physics_property 174
+pkt sable:physics_property 74
+pkt sable:physics_property 126
+pkt sable:physics_property 110
+pkt sable:physics_property 69
+pkt sable:physics_property 192
+pkt sable:physics_property 111
+pkt sable:physics_property 106
+pkt sable:physics_property 112
+pkt sable:physics_property 117
+pkt sable:physics_property 89
+pkt sable:physics_property 124
+pkt sable:physics_property 70
+pkt sable:physics_property 132
+pkt sable:dimension_physics 1
+pkt sable:floating_material 141
+pkt sable:floating_material 257
+pkt sable:floating_material 262
+EV error Error: Read error for undefined : array size is abnormally large, not reading: 30934784
+    at eval (eval at compile (C:\Users\MinEgde\Desktop\123\neoforge-ai-bot\node_modules\protodef\src\compiler.js:262:12), <anonymous>:3893:62)
+    at Object.list (eval at compile (C:\Users\MinEgde\Desktop\123\neoforge-ai-bot\node_modules\protodef\src\compiler.js:262:12), <anonymous>:3902:9)
+    at Object.nbtSwitch (eval at compile (C:\Users\MinEgde\Desktop\123\neoforge-ai-bot\node_modules\protodef\src\compiler.js:262:12), <anonymous>:3944:39)
+    at Object.anonymousNbt (eval at compile (C:\Users\MinEgde\Desktop\123\neoforge-ai-bot\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:64)
+    at ev
+RETURN {"events":["login username=MinEgdAl","error Error: Read error for undefined : array size is abnormally large, not reading: 30934784\n    at eval (eval at compile (C:\\Users\\MinEgde\\Desktop\\123\\neoforge-ai-bot\\node_modules\\protodef\\src\\compiler.js:262:12), <anonymous>:3893:62)\n    at Object.list (eval at compile (C:\\Users\\MinEgde\\Desktop\\123\\neoforge-ai-bot\\node_modules\\protodef\\src\\compiler.js:262:12), <anonymous>:3902:9)\n    at Object.nbtSwitch (eval at compile (C:\\Users\\MinEgde\\Desktop\\123\\neoforge-ai-bot\\node_modules\\protodef\\src\\compiler.js:262:12), <anonymous>:3944:39)\n    at Object.anonymousNbt (eval at compile (C:\\Users\\MinEgde\\Desktop\\123\\neoforge-ai-bot\\node_modules\\protodef\\src\\compiler.js:262:12), <anonymous>:83:64)\n    at ev"],"spawned":true,"snapshot":{"username":"MinEgdAl","position":{"x":0,"y":0,"z":0},"dimension":"overworld"}}
+sent TACZ negotiation, ack, zero reset
+sent empty known maps reply
+sent enum ack
+ERRFULL Error: Read error for undefined : array size is abnormally large, not reading: 30934784
+    at eval (eval at compile (C:\Users\MinEgde\Desktop\123\neoforge-ai-bot\node_modules\protodef\src\compiler.js:262:12), <anonymous>:3893:62)
+    at Object.list (eval at compile (C:\Users\MinEgde\Desktop\123\neoforge-ai-bot\node_modules\protodef\src\compiler.js:262:12), <anonymous>:3902:9)
+    at Object.nbtSwitch (eval at compile (C:\Users\MinEgde\Desktop\123\neoforge-ai-bot\node_modules\protodef\src\compiler.js:262:12), <anonymous>:3944:39)
+    at Object.anonymousNbt (eval at compile (C:\Users\MinEgde\Desktop\123\neoforge-ai-bot\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:64)
+    at eval (eval at compile (C:\Users\MinEgde\Desktop\123\neoforge-ai-bot\node_modules\protodef\src\compiler.js:262:12), <anonymous>:166:56)
+    at Object.SlotComponent (eval at compile (C:\Users\MinEgde\Desktop\123\neoforge-ai-bot\node_modules\protodef\src\compiler.js:262:12), <anonymous>:720:9)
+    at eval (eval at compile (C:\Users\MinEgde\Desktop\123\neoforge-ai-bot\node_modules\protodef\src\compiler.js:262:12), <anonymous>:957:49)
+    at eval (eval at compile (C:\Users\MinEgde\Desktop\123\neoforge-ai-bot\node_modules\protodef\src\compiler.js:262:12), <anonymous>:962:15)
+    at eval (eval at compile (C:\Users\MinEgde\Desktop\123\neoforge-ai-bot\node_modules\protodef\src\compiler.js:262:12), <anonymous>:980:13)
+    at Object.Slot (eval at compile (C:\Users\MinEgde\Desktop\123\neoforge-ai-bot\node_modules\protodef\src\compiler.js:262:12), <anonymous>:982:9)
+EV end test done
+RETURN {"events":["auth ok profile=MinEgdAl","login username=MinEgdAl","error Error: Read error for undefined : array size is abnormally large, not reading: 30934784\n    at eval (eval at compile (C:\\Users\\MinEgde\\Desktop\\123\\neoforge-ai-bot\\node_modules\\protodef\\src\\compiler.js:262:12), <anonymous>:3893:62)\n    at Object.list (eval at compile (C:\\Users\\MinEgde\\Desktop\\123\\neoforge-ai-bot\\node_modules\\protodef\\src\\compiler.js:262:12), <anonymous>:3902:9)\n    at Object.nbtSwitch (eval at compile (C:\\Users\\MinEgde\\Desktop\\123\\neoforge-ai-bot\\node_modules\\protodef\\src\\compiler.js:262:12), <anonymous>:3944:39)\n    at Object.anonymousNbt (eval at compile (C:\\Users\\MinEgde\\Desktop\\123\\neoforge-ai-bot\\node_modules\\protodef\\src\\compiler.js:262:12), <anonymous>:83:64)\n    at ev"],"spawned":true,"snapshot":{"username":"MinEgdAl","position":{"x":0,"y":0,"z":0},"dimension":"overworld"}}
+ERRFIELD play.toClient BUFLEN undefined HEX undefined
+patched initial state handshaking
+patched play-after-login state play
+FAILBUF 368950 77e61c2d6372656174653a73657175656e6365645f617373656d626c792f707265636973696f6e5f6d656368616e69736d2f0101bd100000032a020201a210000001bd1000000101e60e00000001a2100000000100003f800000000000002a020101a210
+EV5 auth ok profile=MinEgdAl
+patched play deserializer catch
+EV5 login username=MinEgdAl
+IGNORED 1 368950 Read error for undefined : array size is abnormally large, not reading: 30934784
+IGNORED 2 1158 Read error for undefined : Unexpected buffer end while reading VarInt
+EV5 spawn {"position":{"x":1015.5,"y":67,"z":3859.5},"dimension":"overworld"}
+RET5 {"events":["auth ok profile=MinEgdAl","login username=MinEgdAl","spawn {\"position\":{\"x\":1015.5,\"y\":67,\"z\":3859.5},\"dimension\":\"overworld\"}"],"spawned":true,"snapshot":{"username":"MinEgdAl","position":{"x":1015.5,"y":67,"z":3859.5},"dimension":"overworld"},"ignored5":2}
+EV5 end diag done

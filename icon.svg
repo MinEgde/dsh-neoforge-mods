@@ -1,0 +1,12 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="neoModJarBody" x1="18" y1="8" x2="18" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7F9BFF"/>
+      <stop offset="1" stop-color="#4662D4"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="20" height="23" rx="4.5" fill="url(#neoModJarBody)"/>
+  <path d="M8 12.4C8 10.03 9.92 8.1 12.3 8.1H23.7C26.07 8.1 28 10.03 28 12.4V14.1H8V12.4Z" fill="#C3D0FF"/>
+  <path d="M18 15.2V25.3M12.95 20.25H23.05" stroke="white" stroke-width="2.7" stroke-linecap="round"/>
+  <path d="M11.5 28.95H24.5" stroke="#3148A8" stroke-width="1.25" stroke-linecap="round" opacity="0.55"/>
+</svg>
